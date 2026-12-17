@@ -175,8 +175,8 @@ const games = [
 
         {
         id: 10,
-        title: "イライラボール",
-        description: "",
+        title: "イライラ棒ル",
+        description: "ギミックを潜り抜けろ",
         category: "その他",
 
         url: "https://tsuji310.github.io/Web_Game_NoBreak/",
