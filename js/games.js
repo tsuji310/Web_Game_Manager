@@ -3,7 +3,7 @@ const games = [
     {
         id: 1,
         title: "クソボウリング",
-        description: "挙動不審なピンを破壊せよ！",
+        description: "挙動不審なピンを破壊！",
         category: "アクション",
 
         url: "https://tsuji310.github.io/Web_Game_bowling/",
